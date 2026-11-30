@@ -1,0 +1,63 @@
+# MITRE ATT&CK
+
+## Overview
+
+MITRE ATT&CK (Adversarial Tactics, Techniques, and Common Knowledge) is a knowledge base of adversary behaviors based on real-world observations. SOC analysts use it to describe what an attacker may be doing, organize detections and threat intelligence, and identify opportunities to improve monitoring and response. ATT&CK is a reference model, not a complete incident timeline or a guarantee that every behavior will be detected.
+
+## Core concepts
+
+- **Tactics** describe an adversary's objective, or **why** they perform an action. Examples include Initial Access, Persistence, and Credential Access.
+- **Techniques** describe a behavior an adversary may use to achieve a tactical objective, or **how** they do it. A technique can be relevant to more than one tactic.
+- **Sub-techniques** provide a more specific description of a technique when the behavior can be usefully divided further. For example, Phishing (T1566) includes sub-techniques such as Spearphishing Attachment (T1566.001).
+- **Procedures** are the particular ways an adversary, group, or tool has carried out a technique or sub-technique. ATT&CK procedure examples help connect the abstract behavior to observed activity; they are not instructions or a required sequence.
+- **Matrices** arrange tactics and their associated techniques into a browsable view. Enterprise, Mobile, and ICS matrices cover different environments. The matrix is a navigation aid, not a linear attack chain.
+- **ATT&CK Navigator** is a web-based tool for exploring ATT&CK and creating layers. Analysts can filter and annotate techniques, assign scores or colors, and compare layers—for example, to document detections or an assessment. A Navigator layer is an analysis artifact, not proof of coverage.
+
+## Coverage and mapping
+
+**Detection coverage** describes how well an organization can observe and identify relevant adversary behaviors. A technique appearing in a SIEM rule, endpoint product, or coverage layer does not by itself establish effective detection. Confirm which systems and data sources are covered, what analytic identifies the behavior, how it was tested, and whether an alert can be investigated.
+
+When mapping an alert, log event, or incident to ATT&CK:
+
+1. Start with the observed behavior and evidence, not a presumed actor or technique.
+2. Select the narrowest technique or sub-technique that the evidence supports; record uncertainty when several mappings are plausible.
+3. Include the relevant platform, data source, time range, and context. A technique mapping is a shared label for behavior, not attribution.
+4. Link mapped behaviors to the telemetry, analytic, validation results, and response actions that support them. Mark untested or partial coverage honestly.
+
+## How a SOC can use ATT&CK
+
+- Enrich alert triage and incident reports with consistent behavior labels.
+- Group related events across endpoint, identity, network, cloud, and other telemetry.
+- Describe threat intelligence and compare reported behaviors without treating a match as proof of attribution.
+- Review which behaviors are observable, detected, and actionable, then prioritize gaps based on the organization's risks and environment.
+- Communicate detection engineering and purple-team assessment results using shared technique identifiers.
+
+ATT&CK helps structure these activities, but it does not replace investigation, evidence handling, threat modeling, or incident-response procedures.
+
+## Limitations
+
+- ATT&CK is a maintained model of publicly known and reported behavior; it is not exhaustive, and entries can change as knowledge and versions evolve.
+- Technique mappings require analyst judgment. Incomplete telemetry or ambiguous evidence can lead to overly broad, overly specific, or incorrect mappings.
+- A technique match does not establish who performed an action, why it occurred, or whether activity is malicious.
+- ATT&CK does not prescribe a fixed attack order, rank risk for an organization, or guarantee that mapped controls will prevent or detect an action.
+- Coverage varies by platform, configuration, data availability, analytic quality, and testing. An unmarked technique is not necessarily a security gap, and a marked one is not necessarily well covered.
+
+## Key takeaway
+
+Use ATT&CK as a common language for describing adversary behavior and examining defensive visibility. Keep mappings tied to evidence, distinguish documented from tested coverage, and revisit them as the environment and ATT&CK evolve.
+
+## References
+
+- [MITRE ATT&CK](https://attack.mitre.org/)
+- [ATT&CK resources and key concepts](https://attack.mitre.org/resources/)
+- [Enterprise ATT&CK Matrix](https://attack.mitre.org/matrices/enterprise/)
+- [ATT&CK Navigator source and documentation](https://github.com/mitre-attack/attack-navigator) and [Navigator application](https://mitre-attack.github.io/attack-navigator/)
+- [ATT&CK updates](https://attack.mitre.org/resources/updates/)
+
+## My Notes
+
+Add room-specific notes, examples, and lessons learned here.
+
+## Completed
+
+- [ ] Room completed
