@@ -1,23 +1,9 @@
 # SOC Level 1 — TryHackMe Learning Portfolio
 
-My practical SOC Level 1 cybersecurity learning portfolio, documenting key concepts, tools, investigations, labs, and lessons learned while progressing through the TryHackMe SOC Level 1 pathway.
+My practical SOC Level 1 learning portfolio. This repository records my progress, notes, labs, and lessons learned as I work through the TryHackMe SOC Level 1 pathway.
 
-## Learning modules
+## Start here
 
-| # | Module | Description |
-|---|---|---|
-| 01 | [Junior Cybersecurity Intro](01-junior-cybersecurity-intro/README.md) | SOC analyst responsibilities and foundational cybersecurity concepts. |
-| 02 | [Cyber Kill Chain](02-cyber-kill-chain/README.md) | A defensive framework for understanding and investigating stages of an intrusion. |
+Open the [SOC Level 1 learning path](SOC%20Level%201/README.md) for the organized module list and current progress.
 
-## Repository structure
-
-```text
-.
-├── README.md
-├── 01-junior-cybersecurity-intro/
-│   └── README.md
-└── 02-cyber-kill-chain/
-    └── README.md
-```
-
-Each numbered folder is a learning module. Its README contains an overview, key concepts, notes, and SOC relevance.
+> The structured learning-path pages are being added alongside the existing notes. Existing source files are linked from the new sections so no notes are lost.
